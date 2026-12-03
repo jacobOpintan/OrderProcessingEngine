@@ -5,6 +5,7 @@ var dataDirectory = Path.Combine(
     AppContext.BaseDirectory, "Data");
 
 var jsonDataService = new JsonDataService();
+var validationService = new OrderValidationService();
 
 try
 {
@@ -18,6 +19,28 @@ try
 
     Console.WriteLine($"Customers loaded: {customers.Count}");
     Console.WriteLine($"Orders loaded: {orders.Count}");
+
+    var customerErrors =
+        validationService.ValidateCustomers(customers);
+
+    var orderErrors =
+        validationService.ValidateOrders(orders, customers);
+
+    var allErrors = customerErrors.Concat(orderErrors).ToList();
+
+    if (allErrors.Count > 0)
+    {
+        Console.WriteLine("\nValidation errors found:");
+
+        foreach (var error in allErrors)
+        {
+            Console.WriteLine($"- {error}");
+        }
+    }
+    else
+    {
+        Console.WriteLine("\nAll data passed validation!");
+    }
 }
 catch (FileNotFoundException ex)
 {
