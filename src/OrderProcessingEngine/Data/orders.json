@@ -1,0 +1,78 @@
+
+[
+  {
+    "OrderId": 1001,
+    "CustomerId": 1,
+    "OrderDate": "2026-11-01T10:30:00",
+    "Items": [
+      {
+        "ProductName": "Laptop",
+        "Quantity": 1,
+        "UnitPrice": 4500.00
+      },
+      {
+        "ProductName": "Mouse",
+        "Quantity": 2,
+        "UnitPrice": 150.00
+      }
+    ]
+  },
+  {
+    "OrderId": 1002,
+    "CustomerId": 2,
+    "OrderDate": "2026-11-01T14:15:00",
+    "Items": [
+      {
+        "ProductName": "Keyboard",
+        "Quantity": 1,
+        "UnitPrice": 300.00
+      },
+      {
+        "ProductName": "Monitor",
+        "Quantity": 1,
+        "UnitPrice": 1800.00
+      }
+    ]
+  },
+  {
+    "OrderId": 1003,
+    "CustomerId": 1,
+    "OrderDate": "2026-11-02T09:00:00",
+    "Items": [
+      {
+        "ProductName": "Laptop",
+        "Quantity": 2,
+        "UnitPrice": 4500.00
+      }
+    ]
+  },
+  {
+    "OrderId": 1004,
+    "CustomerId": 3,
+    "OrderDate": "2026-11-02T16:45:00",
+    "Items": [
+      {
+        "ProductName": "Headphones",
+        "Quantity": 2,
+        "UnitPrice": 250.00
+      }
+    ]
+  },
+  {
+    "OrderId": 1005,
+    "CustomerId": 4,
+    "OrderDate": "2026-11-03T11:20:00",
+    "Items": [
+      {
+        "ProductName": "Monitor",
+        "Quantity": 2,
+        "UnitPrice": 1800.00
+      },
+      {
+        "ProductName": "Mouse",
+        "Quantity": 1,
+        "UnitPrice": 150.00
+      }
+    ]
+  }
+]
