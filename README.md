@@ -104,7 +104,7 @@ Reports are displayed in the console and exported to:
 ### Clone the repository
 
 ```bash
-git clone <YOUR-GITHUB-REPOSITORY-URL>
+git clone https://github.com/jacobOpintan/OrderProcessingEngine.git
 cd OrderProcessingEngine
 ```
 
