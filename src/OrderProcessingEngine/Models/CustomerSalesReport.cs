@@ -1,0 +1,13 @@
+
+namespace OrderProcessingEngine.Models;
+
+public class CustomerSalesReport
+{
+    public int CustomerId { get; set; }
+
+    public string CustomerName { get; set; } = string.Empty;
+
+    public int OrderCount { get; set; }
+
+    public decimal TotalSpent { get; set; }
+}

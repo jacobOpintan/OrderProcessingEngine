@@ -1,0 +1,18 @@
+==================================
+       ORDER PROCESSING REPORT
+==================================
+
+TOP CUSTOMERS
+John Mensah | Orders: 2 | Total Spent: GH₵12,210.00
+Akosua Owusu | Orders: 1 | Total Spent: GH₵3,750.00
+Ama Boateng | Orders: 1 | Total Spent: GH₵2,100.00
+Kwame Asante | Orders: 1 | Total Spent: GH₵475.00
+
+SALES PER DAY
+2026-11-01 | Orders: 2 | Sales: GH₵6,660.00
+2026-11-02 | Orders: 2 | Sales: GH₵8,125.00
+2026-11-03 | Orders: 1 | Sales: GH₵3,750.00
+
+OVERALL SUMMARY
+Total Orders: 5
+Total Revenue: GH₵18,535.00
