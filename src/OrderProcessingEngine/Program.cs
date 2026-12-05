@@ -1,4 +1,4 @@
-﻿
+﻿using OrderProcessingEngine.Models;
 using OrderProcessingEngine.Services;
 
 var dataDirectory = Path.Combine(
@@ -40,6 +40,26 @@ try
     else
     {
         Console.WriteLine("\nAll data passed validation!");
+
+        var pricingService = new PricingService();
+
+        Console.WriteLine("\nORDER PRICING RESULTS");
+
+        foreach (var order in orders)
+        {
+            var customer = customers.First(
+                c => c.CustomerId == order.CustomerId);
+
+            var pricing = pricingService.CalculatePricing(
+                order, customer);
+
+            Console.WriteLine($"\nOrder ID: {order.OrderId}");
+            Console.WriteLine($"Customer: {customer.Name}");
+            Console.WriteLine($"Subtotal: GH₵{pricing.Subtotal:N2}");
+            Console.WriteLine($"Bulk Discount: GH₵{pricing.BulkDiscount:N2}");
+            Console.WriteLine($"VIP Discount: GH₵{pricing.VipDiscount:N2}");
+            Console.WriteLine($"Final Total: GH₵{pricing.FinalTotal:N2}");
+        }
     }
 }
 catch (FileNotFoundException ex)

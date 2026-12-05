@@ -3,21 +3,25 @@
   {
     "CustomerId": 1,
     "Name": "John Mensah",
-    "Email": "john@example.com"
+    "Email": "john@example.com",
+    "IsVip": true
   },
   {
     "CustomerId": 2,
     "Name": "Ama Boateng",
-    "Email": "ama@example.com"
+    "Email": "ama@example.com",
+    "IsVip": false
   },
   {
     "CustomerId": 3,
     "Name": "Kwame Asante",
-    "Email": "kwame@example.com"
+    "Email": "kwame@example.com",
+    "IsVip": true
   },
   {
     "CustomerId": 4,
     "Name": "Akosua Owusu",
-    "Email": "akosua@example.com"
+    "Email": "akosua@example.com",
+    "IsVip": false
   }
 ]
